@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""triagem.py — a triagem das novidades do Claude (kit triagem-do-claude, inematds, MIT).
+"""triagem.py — a triagem das novidades do Claude (kit triagem-do-claude, linnoff88-dev, MIT).
 
 Três perguntas para cada novidade:
   1. Está no seu plano e na sua plataforma?        não → IGNORAR (por enquanto)
@@ -147,7 +147,7 @@ def cmd_teste(a, cat):
     print(f"\nServiu se: {n['serviu_se']}")
     print(f"Cuidado: {n['cuidado']}")
     if n.get("kit"):
-        print(f"Kit INEMA que aprofunda: {n['kit']}")
+        print(f"Kit ARCKHÉ AI que aprofunda: {n['kit']}")
     print(f"Fonte: {n['fonte']}")
 
 

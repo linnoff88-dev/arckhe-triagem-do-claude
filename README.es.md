@@ -1,6 +1,6 @@
 # Triaje de Claude
 
-[![Deja de probar todo lo de Claude: el triaje de las novedades](guia/assets/banner-es.jpg)](https://inematds.github.io/triagem-do-claude/guia/es/)
+[![Deja de probar todo lo de Claude: el triaje de las novedades](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,16 +13,16 @@ que te sirven **esta semana**, con la prueba de 10 minutos de cada una y el enla
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/triagem-do-claude/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/es/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=SG6WXTDJ8Ds
 
 ## Cómo empezar: pega esto en Claude
 
-> Lee el repositorio https://github.com/inematds/triagem-do-claude (README, novidades.json y LIMITES.md). Después hazme tres preguntas, una a la vez: cuál es mi plan de Claude, dónde lo uso (web, Desktop en Mac o Windows, Linux, terminal) y cuáles son los 2 o 3 problemas que más me estorban esta semana. Con las respuestas, pasa las 12 novedades por el triaje (plan → problema → 10 minutos), con un máximo de 3 en "probar ahora", y muéstrame la prueba de 10 minutos de la primera. No actives ni instales nada antes de mi sí.
+> Lee el repositorio https://github.com/linnoff88-dev/arckhe-triagem-do-claude (README, novidades.json y LIMITES.md). Después hazme tres preguntas, una a la vez: cuál es mi plan de Claude, dónde lo uso (web, Desktop en Mac o Windows, Linux, terminal) y cuáles son los 2 o 3 problemas que más me estorban esta semana. Con las respuestas, pasa las 12 novedades por el triaje (plan → problema → 10 minutos), con un máximo de 3 en "probar ahora", y muéstrame la prueba de 10 minutos de la primera. No actives ni instales nada antes de mi sí.
 
 **¿Hay que instalar algo?** Para el pedido de arriba, no. El `triagem.py` (opcional) solo necesita Python 3.
-**¿Dónde se descarga?** [ZIP del kit](https://github.com/inematds/triagem-do-claude/archive/refs/heads/main.zip) o `git clone`.
+**¿Dónde se descarga?** [ZIP del kit](https://github.com/linnoff88-dev/arckhe-triagem-do-claude/archive/refs/heads/main.zip) o `git clone`.
 
 ---
 
@@ -95,9 +95,9 @@ python3 -m unittest discover -s tests     # 18 testes
 ## Límites
 
 Qué se probó y qué no, y lo que circula y no está en la página oficial: [LIMITES.md](LIMITES.md).
-Kits INEMA que profundizan: [apps-do-claude](https://inematds.github.io/apps-do-claude/guia/),
-[mcp2-na-pratica](https://inematds.github.io/mcp2-na-pratica/guia/), [fable-barato](https://inematds.github.io/fable-barato/guia/).
+Kits ARCKHÉ AI que profundizan: [apps-do-claude](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/),
+[mcp2-na-pratica](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/), [fable-barato](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/).
 
 ---
 
-Hecho por [INEMA.CLUB](https://inema.club) — gratis, directo en internet. Licencia MIT.
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-triagem-do-claude) — gratis, directo en internet. Licencia MIT.

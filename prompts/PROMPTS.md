@@ -4,7 +4,7 @@ Cole no Claude (chat, Desktop ou Claude Code). Troque o que está entre `< >`.
 
 ## 1. A triagem feita pelo Claude (comece por aqui)
 
-> Leia o repositório https://github.com/inematds/triagem-do-claude (README, novidades.json e LIMITES.md). Depois me
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-triagem-do-claude (README, novidades.json e LIMITES.md). Depois me
 > faça três perguntas, uma de cada vez: qual é o meu plano do Claude, onde eu uso (web, Desktop no Mac ou Windows,
 > Linux, terminal) e quais são os 2 ou 3 problemas que mais me atrapalham esta semana. Com as respostas, passe as
 > 12 novidades pela triagem: (1) está no meu plano e onde eu uso? não → ignorar; plano não confirmado na fonte →

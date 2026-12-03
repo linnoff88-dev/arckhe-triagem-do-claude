@@ -46,7 +46,7 @@
       ],
       "serviu_se": "você abriu pelo ícone pelo menos 3 vezes na semana",
       "cuidado": "a Anthropic não revisa os apps; acesso total só para app que você escreveu. Pedidos do app contam no limite. Sem Linux, web e celular.",
-      "kit": "https://inematds.github.io/apps-do-claude/guia/",
+      "kit": "https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/",
       "fonte": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
       "planos_confirmado": true
     },
@@ -297,7 +297,7 @@
       ],
       "serviu_se": "ele usou a ferramenta do jeito certo sem você escrever o passo a passo",
       "cuidado": "receita de terceiro é instrução: leia o que a skill manda fazer antes de confiar.",
-      "kit": "https://inematds.github.io/mcp2-na-pratica/guia/",
+      "kit": "https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/",
       "fonte": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
       "planos_confirmado": false
     },
@@ -394,7 +394,7 @@
       ],
       "serviu_se": "destravou a tarefa gastando menos do que o modelo forte sozinho",
       "cuidado": "o Fable como conselheiro cobra do crédito de uso e pede o seu OK uma vez. A Anthropic diz: o resultado depende da tarefa, teste no seu trabalho.",
-      "kit": "https://inematds.github.io/fable-barato/guia/",
+      "kit": "https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/",
       "fonte": "https://code.claude.com/docs/en/advisor",
       "planos_confirmado": false
     }

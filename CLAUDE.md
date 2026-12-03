@@ -6,7 +6,7 @@ plano que a fonte não confirma fica `planos_confirmado: false`. Sem crédito de
 produto que não seja da própria novidade.
 
 - Testes: `python3 -m unittest discover -s tests`.
-- Commits: autor `inematds <inematds@gmail.com>`. Guia em `guia/` (PT + en/ + es/).
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`. Guia em `guia/` (PT + en/ + es/).
 
 ## Self-learning
 
