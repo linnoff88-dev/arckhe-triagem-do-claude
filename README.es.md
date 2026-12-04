@@ -1,6 +1,6 @@
 # Triaje de Claude
 
-[![Deja de probar todo lo de Claude: el triaje de las novedades](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/es/)
+[![Deja de probar todo lo de Claude: el triaje de las novedades](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/)](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

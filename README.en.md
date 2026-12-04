@@ -1,6 +1,6 @@
 # Claude Triage
 
-[![Stop testing everything in Claude: triage what's new](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/en/)
+[![Stop testing everything in Claude: triage what's new](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/)](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
