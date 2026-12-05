@@ -1,4 +1,35 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prompts — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/capa/favicon.ico" type="image/x-icon"><style>
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prompts — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/capa/favicon.ico" type="image/x-icon"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
 .hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
@@ -22,4 +53,45 @@ td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
 .nav a:hover{border-color:#6C67BD;color:#6C67BD}
 .rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
 .rodape a{color:#697B93}
-</style></head><body><div class="hero"><h1>Prompts</h1><p>ARCKHÉ AI</p></div><div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/">Docs</a></div><div class="wrap"><p>Cole no Claude (chat, Desktop ou Claude Code). Troque o que está entre <code>< ></code>.</p><h2>1. A triagem feita pelo Claude (comece por aqui)</h2><p>> Leia o repositório https://github.com/linnoff88-dev/arckhe-triagem-do-claude (README, novidades.json e LIMITES.md). Depois me</p><p>> faça três perguntas, uma de cada vez: qual é o meu plano do Claude, onde eu uso (web, Desktop no Mac ou Windows,</p><p>> Linux, terminal) e quais são os 2 ou 3 problemas que mais me atrapalham esta semana. Com as respostas, passe as</p><p>> 12 novidades pela triagem: (1) está no meu plano e onde eu uso? não → ignorar; plano não confirmado na fonte →</p><p>> conferir; (2) resolve um problema meu desta semana? não → guardar; (3) testa em 10 minutos? sim → testar agora,</p><p>> não → marcar um bloco. No máximo 3 em "testar agora". Me mostre a tabela e o teste de 10 minutos da primeira.</p><p>> Não ligue nem instale nada antes do meu sim. Se não conseguir abrir o link, me diga e eu anexo o ZIP do kit.</p><h2>2. Conferir se a novidade mudou (antes de testar)</h2><p>> Abra a página oficial <URL do campo fonte> e me diga, em 5 linhas: o que mudou em relação a isto: "<campo oque,</p><p>> planos e status do novidades.json>". Se mudou plano, plataforma ou status, me diga a linha nova do novidades.json.</p><h2>3. /ship pela primeira vez, sem susto</h2><p>> Estou num repositório de teste. Antes de eu digitar /ship, confira: claude --version (2.1.330 ou mais novo),</p><p>> gh --version (2.63 ou mais novo), gh auth status, git --version (2.38 ou mais novo) e git status (só os arquivos</p><p>> que eu quero no PR, nenhum segredo). Me diga o que falta. Não faça commit nem push.</p><h2>4. Code Mode: medir antes de ligar</h2><p>> Vou medir o Code Mode. Me dê uma tarefa deste repositório que leia muitos arquivos e use várias ferramentas, e o</p><p>> passo a passo: rodar sem a variável, olhar /context, sair, rodar com CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1, repetir</p><p>> a tarefa e olhar /context de novo. No fim, me ajude a anotar os dois números no triagem.py (marcar codemode).</p><h2>5. Advisor numa tarefa que trava</h2><p>> Esta tarefa costuma travar: <descreva>. Rode com o conselheiro ligado (/advisor) e me diga, no fim, em que pontos</p><p>> você consultou o conselheiro e o que mudou na solução. Lembre: o Fable como conselheiro cobra do crédito de uso.</p><h2>6. Whiteboards ou Sheets: o teste de 10 minutos</h2><p>><Whiteboards> Aqui estão 20 ideias soltas: <cole>. Monte um quadro, agrupe por tema e marque as 3 mais rápidas.</p><p>><Sheets> Importe este CSV <anexe, sem dado sensível>, some <coluna> por mês e marque o mês mais fraco. Me mostre a</p><p>> fórmula que você usou.</p><h2>7. Revisão da semana</h2><p>> Rode <code>python3 triagem.py relatorio</code> (ou leia o meu triagem.json) e me diga: das que eu testei, quais ficam no meu</p><p>> dia a dia, quais eu largo e o que entra na triagem da semana que vem.</p></div><div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/">arckhe-triagem-do-claude</a></div></body></html>
+/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><div class="hero"><h1>Prompts</h1><p>Arckhé</p></div><div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/">Docs</a></div><div class="wrap"><p>Cole no Claude (chat, Desktop ou Claude Code). Troque o que está entre <code>< ></code>.</p><h2>1. A triagem feita pelo Claude (comece por aqui)</h2><p>> Leia o repositório https://github.com/linnoff88-dev/arckhe-triagem-do-claude (README, novidades.json e LIMITES.md). Depois me</p><p>> faça três perguntas, uma de cada vez: qual é o meu plano do Claude, onde eu uso (web, Desktop no Mac ou Windows,</p><p>> Linux, terminal) e quais são os 2 ou 3 problemas que mais me atrapalham esta semana. Com as respostas, passe as</p><p>> 12 novidades pela triagem: (1) está no meu plano e onde eu uso? não → ignorar; plano não confirmado na fonte →</p><p>> conferir; (2) resolve um problema meu desta semana? não → guardar; (3) testa em 10 minutos? sim → testar agora,</p><p>> não → marcar um bloco. No máximo 3 em "testar agora". Me mostre a tabela e o teste de 10 minutos da primeira.</p><p>> Não ligue nem instale nada antes do meu sim. Se não conseguir abrir o link, me diga e eu anexo o ZIP do kit.</p><h2>2. Conferir se a novidade mudou (antes de testar)</h2><p>> Abra a página oficial <URL do campo fonte> e me diga, em 5 linhas: o que mudou em relação a isto: "<campo oque,</p><p>> planos e status do novidades.json>". Se mudou plano, plataforma ou status, me diga a linha nova do novidades.json.</p><h2>3. /ship pela primeira vez, sem susto</h2><p>> Estou num repositório de teste. Antes de eu digitar /ship, confira: claude --version (2.1.330 ou mais novo),</p><p>> gh --version (2.63 ou mais novo), gh auth status, git --version (2.38 ou mais novo) e git status (só os arquivos</p><p>> que eu quero no PR, nenhum segredo). Me diga o que falta. Não faça commit nem push.</p><h2>4. Code Mode: medir antes de ligar</h2><p>> Vou medir o Code Mode. Me dê uma tarefa deste repositório que leia muitos arquivos e use várias ferramentas, e o</p><p>> passo a passo: rodar sem a variável, olhar /context, sair, rodar com CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1, repetir</p><p>> a tarefa e olhar /context de novo. No fim, me ajude a anotar os dois números no triagem.py (marcar codemode).</p><h2>5. Advisor numa tarefa que trava</h2><p>> Esta tarefa costuma travar: <descreva>. Rode com o conselheiro ligado (/advisor) e me diga, no fim, em que pontos</p><p>> você consultou o conselheiro e o que mudou na solução. Lembre: o Fable como conselheiro cobra do crédito de uso.</p><h2>6. Whiteboards ou Sheets: o teste de 10 minutos</h2><p>><Whiteboards> Aqui estão 20 ideias soltas: <cole>. Monte um quadro, agrupe por tema e marque as 3 mais rápidas.</p><p>><Sheets> Importe este CSV <anexe, sem dado sensível>, some <coluna> por mês e marque o mês mais fraco. Me mostre a</p><p>> fórmula que você usou.</p><h2>7. Revisão da semana</h2><p>> Rode <code>python3 triagem.py relatorio</code> (ou leia o meu triagem.json) e me diga: das que eu testei, quais ficam no meu</p><p>> dia a dia, quais eu largo e o que entra na triagem da semana que vem.</p></div><div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-triagem-do-claude/">arckhe-triagem-do-claude</a></div><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
