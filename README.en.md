@@ -100,4 +100,4 @@ ARCKHÉ AI kits that go deeper: [apps-do-claude](https://linnoff88-dev.github.io
 
 ---
 
-Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-triagem-do-claude) — free, right on the internet. MIT License.
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-triagem-do-claude/) — free, right on the internet. MIT License.
